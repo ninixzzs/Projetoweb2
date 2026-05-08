@@ -8,6 +8,33 @@
     <title>Projeto web</title>
 </head>
 <body>
+    <header>
+        <h1>Meus projetos</h1>
+        <p>Os melhores Projetos Devs</p>
+        <div>
+            <input type="button" class="cor" onclick="trocar('#6A5ACD')">
+            <input type="button" class="cor" onclick="trocar('#836FFF')">
+            <input type="button" class="cor" onclick="trocar('#6959CD')">
+        </div>
+    </header>
+    <main>
+        <button onclick="cardProdutos(produtos)"> Mostrar Todos (map) </button>
+        <button onclick="filtarPromoçoes()"> Apenas promoções (Filter)</button>
+        <button onclick="calcularTotal()">Calcular total (Reduce)</button>
+
+        <div class="lista-produtos" id="grid"></div>
+        <h2 id="resultado-total"></h2>
+        <footter>
+            <p>&copy;-2026- todos os direitos reservador</p>
+        </footter>
+    </main>
+
+
+
+
+
+
+
     <!--Js externo-->
     <srcipt src="./src/js/script.js"></srcipt>
 </body>
